@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Blog Veterinario</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                🐾 Veterinaria Cochi
+            </a>
+
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Inicio</a>
+                <a class="nav-link active" href="myblog.html">Blog</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="container py-5">
+
+        <!-- Nosotros -->
+        <section>
+            <h2 class="mb-4">Sobre Nosotros</h2>
+
+            <div class="row align-items-center">
+
+                <div class="col-md-7">
+                    <p>
+                        Somos una veterinaria comprometida con la salud
+                        y bienestar de las mascotas.
+                    </p>
+
+                    <p>
+                        Contamos con personal capacitado y tecnología
+                        moderna para brindar la mejor atención.
+                    </p>
+                </div>
+
+                <div class="col-md-5">
+                    <img src="./descarga1.jpg"
+                        class="img-fluid rounded shadow"
+                        alt="Mascota">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Servicios -->
+        <section class="mt-5">
+
+            <h2 class="mb-4">Servicios</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="./images2.jpg"
+                            class="card-img-top"
+                            alt="Vacunación">
+
+                        <div class="card-body">
+                            <h5>Vacunación</h5>
+
+                            <p>
+                                Protegemos la salud de tu mascota mediante
+                                esquemas de vacunación completos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="./images3.jpg"
+                            class="card-img-top"
+                            alt="Baño">
+
+                        <div class="card-body">
+                            <h5>Baño y Peluquería</h5>
+
+                            <p>
+                                Higiene profesional para mantener
+                                saludable a tu mascota.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="./images4.jpg"
+                            class="card-img-top"
+                            alt="Esterilización">
+
+                        <div class="card-body">
+                            <h5>Esterilización</h5>
+
+                            <p>
+                                Procedimientos seguros realizados
+                                por médicos veterinarios.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contacto -->
+        <section class="mt-5">
+
+            <h2>Contáctanos</h2>
+
+            <form class="bg-light p-4 rounded shadow">
+
+                <div class="mb-3">
+                    <label class="form-label">Nombre</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Correo</label>
+                    <input type="email" class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Mensaje</label>
+                    <textarea class="form-control" rows="4"></textarea>
+                </div>
+
+                <button class="btn btn-primary">
+                    Enviar
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+    <!-- Ubicación -->
+<section class="container my-5" id="ubicacion">
+    <h2 class="text-center mb-4">📍 Nuestra Ubicación</h2>
+
+    <div class="row align-items-center">
+        <div class="col-md-5">
+            <h4>Veterinaria Cochi</h4>
+            <p><strong>Dirección:</strong> Av. Principal #123, Ciudad, Estado.</p>
+            <p><strong>Teléfono:</strong> (123) 456-7890</p>
+            <p><strong>Horario:</strong> Lunes a Sábado de 9:00 AM a 7:00 PM</p>
+
+            <a href="https://maps.google.com"
+               target="_blank"
+               class="btn btn-success">
+               Ver en Google Maps
+            </a>
+        </div>
+
+        <div class="col-md-7">
+            <iframe
+                src="https://www.google.com/maps?q=Ciudad%20de%20Mexico&output=embed"
+                width="100%"
+                height="350"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+    <footer>
+        <p>© 2026 Veterinaria Cochi</p>
+    </footer>
+
+</body>
+
+</html>
